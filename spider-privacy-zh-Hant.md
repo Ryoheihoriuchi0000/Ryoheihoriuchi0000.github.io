@@ -4,7 +4,7 @@
 
 **TimeSpinner - Circle Calendar**（iOS，以下簡稱「本 App」）依照本隱私權政策妥善處理使用者的個人資料。
 
-最後更新：2026年12月1日
+最後更新：2026年12月2日
 
 ---
 
@@ -44,6 +44,16 @@ TimeSpinner Plus 的購買由 Apple 處理。本 App 透過 Apple 確認購買�
 
 本 App 不會收集姓名、聯絡人、精確位置或瀏覽記錄。電子郵件地址僅在登入時使用。
 
+### 1-7. 使用情況記錄
+本 App 使用 Google Analytics（分析，Google 的 Firebase）來確認使用情況，並衡量推廣本 App 的廣告成效。以下資訊會自動收集並傳送給 Google。
+
+- 每次安裝本 App 的 ID、裝置型號和系統版本、語言、依 IP 位址推測的大致位置
+- 首次開啟本 App 的日期和時間，以及使用情況（開啟次數和時間）
+- App 內購買資訊（商品 ID、名稱和價格）
+- 允許追蹤時為裝置的廣告識別碼，不允許時為供應商識別碼
+
+分析資料與 Google Ads 連結。收集的資訊用於確認來自廣告的安裝次數，並最佳化廣告投放。
+
 ---
 
 ## 2. 使用目的
@@ -53,6 +63,7 @@ TimeSpinner Plus 的購買由 Apple 處理。本 App 透過 Apple 確認購買�
 - 統計使用者人數
 - 向購買 TimeSpinner Plus 的使用者提供功能
 - 向未使用 TimeSpinner Plus 的使用者顯示廣告
+- 確認使用情況，並衡量本 App 廣告的成效
 
 ---
 
@@ -64,6 +75,8 @@ TimeSpinner Plus 的購買由 Apple 處理。本 App 透過 Apple 確認購買�
 |---|---|---|
 | Google AdMob | Google LLC | 顯示廣告（僅在未使用 TimeSpinner Plus 時） |
 | Firebase Authentication / Cloud Firestore | Google LLC | 帳號驗證、行程和標籤的儲存與同步、統計使用者人數 |
+| Google Analytics（Firebase） | Google LLC | 確認使用情況、衡量廣告成效 |
+| Google Ads | Google LLC | 衡量本 App 廣告的成效並最佳化投放 |
 | App Store / StoreKit | Apple Inc. | 購買 TimeSpinner Plus |
 
 各公司的隱私權政策請參閱其官方頁面。

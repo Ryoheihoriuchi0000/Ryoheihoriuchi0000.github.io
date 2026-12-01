@@ -4,7 +4,7 @@
 
 **TimeSpinner - Circle Calendar**（iOS，以下简称“本应用”）依照本隐私政策妥善处理用户的个人信息。
 
-最后更新：2026年12月1日
+最后更新：2026年12月2日
 
 ---
 
@@ -44,6 +44,16 @@ TimeSpinner Plus 的购买由 Apple 处理。本应用通过 Apple 确认购买�
 
 本应用不会收集姓名、联系人、精确位置或浏览记录。电子邮件地址仅在登录时使用。
 
+### 1-7. 使用情况记录
+本应用使用 Google Analytics（分析，Google 的 Firebase）来确认使用情况，并衡量推广本应用的广告效果。以下信息会自动收集并发送给 Google。
+
+- 每次安装本应用的 ID、设备型号和系统版本、语言、根据 IP 地址推断的大致位置
+- 首次打开本应用的日期和时间，以及使用情况（打开次数和时长）
+- 应用内购买信息（商品 ID、名称和价格）
+- 允许跟踪时为设备的广告标识符，不允许时为供应商标识符
+
+分析数据与 Google Ads 关联。收集的信息用于确认来自广告的安装量，并优化广告投放。
+
 ---
 
 ## 2. 使用目的
@@ -53,6 +63,7 @@ TimeSpinner Plus 的购买由 Apple 处理。本应用通过 Apple 确认购买�
 - 统计用户数量
 - 向购买了 TimeSpinner Plus 的用户提供功能
 - 向未使用 TimeSpinner Plus 的用户显示广告
+- 确认使用情况，并衡量本应用广告的效果
 
 ---
 
@@ -64,6 +75,8 @@ TimeSpinner Plus 的购买由 Apple 处理。本应用通过 Apple 确认购买�
 |---|---|---|
 | Google AdMob | Google LLC | 显示广告（仅在未使用 TimeSpinner Plus 时） |
 | Firebase Authentication / Cloud Firestore | Google LLC | 账户认证、日程和标签的保存与同步、统计用户数量 |
+| Google Analytics（Firebase） | Google LLC | 确认使用情况、衡量广告效果 |
+| Google Ads | Google LLC | 衡量本应用广告的效果并优化投放 |
 | App Store / StoreKit | Apple Inc. | 购买 TimeSpinner Plus |
 
 各公司的隐私政策请参阅其官方页面。

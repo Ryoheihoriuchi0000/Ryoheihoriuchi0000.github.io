@@ -4,7 +4,7 @@
 
 **TimeSpinner - Circle Calendar**(iOS, 이하 "본 앱")는 본 개인정보 처리방침에 따라 이용자의 개인정보를 적절히 취급합니다.
 
-최종 수정일: 2026년 12월 1일
+최종 수정일: 2026년 12월 2일
 
 ---
 
@@ -44,6 +44,16 @@ TimeSpinner Plus를 이용하지 않는 경우 Google AdMob 광고를 표시합�
 
 본 앱은 이름, 연락처, 정확한 위치, 검색 기록을 수집하지 않습니다. 이메일 주소는 로그인한 경우에만 사용합니다.
 
+### 1-7. 이용 현황 기록
+본 앱은 이용 현황을 확인하고 본 앱을 소개하는 광고의 효과를 측정하기 위해 Google 애널리틱스(Google의 Firebase)를 사용합니다. 다음 정보가 자동으로 수집되어 Google에 전송됩니다.
+
+- 앱 설치별 ID, 기기 모델과 OS 버전, 언어, IP 주소로 추정한 대략적인 위치
+- 앱을 처음 연 날짜와 시간, 이용 현황(연 횟수와 시간)
+- 앱 내 구매 정보(상품 ID, 이름, 가격)
+- 추적을 허용한 경우에는 기기의 광고 식별자, 허용하지 않은 경우에는 벤더 식별자
+
+애널리틱스는 Google Ads와 연결되어 있습니다. 수집한 정보는 광고를 통한 설치 수 확인과 광고 게재 최적화에 사용됩니다.
+
 ---
 
 ## 2. 이용 목적
@@ -53,6 +63,7 @@ TimeSpinner Plus를 이용하지 않는 경우 Google AdMob 광고를 표시합�
 - 이용자 수를 파악하기 위해
 - TimeSpinner Plus를 구매한 이용자에게 기능을 제공하기 위해
 - TimeSpinner Plus를 이용하지 않는 이용자에게 광고를 표시하기 위해
+- 이용 현황을 확인하고 본 앱 광고의 효과를 측정하기 위해
 
 ---
 
@@ -64,6 +75,8 @@ TimeSpinner Plus를 이용하지 않는 경우 Google AdMob 광고를 표시합�
 |---|---|---|
 | Google AdMob | Google LLC | 광고 표시(TimeSpinner Plus를 이용하지 않는 경우에만) |
 | Firebase Authentication / Cloud Firestore | Google LLC | 계정 인증, 일정과 태그의 저장 및 동기화, 이용자 수 파악 |
+| Google 애널리틱스(Firebase) | Google LLC | 이용 현황 확인, 광고 효과 측정 |
+| Google Ads | Google LLC | 본 앱 광고의 효과 측정과 게재 최적화 |
 | App Store / StoreKit | Apple Inc. | TimeSpinner Plus 구매 |
 
 각 회사의 개인정보 처리방침은 각 회사의 공식 페이지에서 확인해 주세요.

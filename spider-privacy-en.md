@@ -4,7 +4,7 @@
 
 **TimeSpinner - Circle Calendar** (iOS, hereinafter "the App") protects users' personal information appropriately in accordance with this Privacy Policy.
 
-Last updated: December 1, 2026
+Last updated: December 2, 2026
 
 ---
 
@@ -44,6 +44,16 @@ If you do not have TimeSpinner Plus, the App shows ads through Google AdMob. Goo
 
 The App does not collect your name, contacts, precise location or browsing history. Your email address is used only if you log in.
 
+### 1-7. Usage Records
+The App uses Google Analytics (Google's Firebase) to check how the App is used and to measure how well ads that introduce the App perform. The following information is collected automatically and sent to Google.
+
+- An ID for each installation of the App, your device model and OS version, language, and the approximate location estimated from your IP address
+- The date and time you first opened the App, and usage (how often and how long you opened it)
+- Information on in-app purchases (product ID, name, and price)
+- Your device's advertising identifier if you allow tracking, or the vendor identifier if you do not
+
+Analytics is linked with Google Ads. The collected information is used to check the number of installs from ads and to optimize ad delivery.
+
 ---
 
 ## 2. Purpose of Use
@@ -53,6 +63,7 @@ The App does not collect your name, contacts, precise location or browsing histo
 - Counting the number of users
 - Unlocking TimeSpinner Plus for people who purchased it
 - Showing ads to people who do not have TimeSpinner Plus
+- Checking how the App is used and measuring how well ads for the App perform
 
 ---
 
@@ -64,6 +75,8 @@ Except as described below or as required by law, we do not provide your informat
 |---|---|---|
 | Google AdMob | Google LLC | Showing ads (only without TimeSpinner Plus) |
 | Firebase Authentication / Cloud Firestore | Google LLC | Account authentication, storing and syncing events and tags, counting users |
+| Google Analytics (Firebase) | Google LLC | Checking usage, measuring ad performance |
+| Google Ads | Google LLC | Measuring and optimizing ads for the App |
 | App Store / StoreKit | Apple Inc. | Purchases of TimeSpinner Plus |
 
 Please refer to each company's official page for their privacy policies.
