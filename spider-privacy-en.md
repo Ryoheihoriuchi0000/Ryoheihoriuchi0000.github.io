@@ -4,7 +4,7 @@
 
 **TimeSpinner - Circle Calendar** (iOS, hereinafter "the App") protects users' personal information appropriately in accordance with this Privacy Policy.
 
-Last updated: December 2, 2026
+Last updated: December 5, 2026
 
 ---
 
@@ -22,7 +22,7 @@ Only if you log in from Account in Settings, the App stores the following in Goo
 
 Your password is kept by Firebase, and the developer cannot see it. When you log in with Apple, the App does not receive your name.
 
-Even if you do not log in, the App creates an anonymous Firebase Authentication account (a random ID) at launch to count the number of users. The anonymous account is never linked to your events, tags, email address or any other information that identifies you.
+Even if you do not log in, the App creates an anonymous Firebase Authentication account (a random ID) at launch to count the number of users. The anonymous account is never linked to your events, tags, email address or any other information that identifies you. To count users by type of device, the type of device used and the dates of use are saved together with the account ID (including anonymous accounts).
 
 ### 1-3. Calendar Integration (TimeSpinner Plus)
 **Calendar Import**: If you turn on Calendar Import in Settings and allow access to calendars, the App reads events in the iPhone Calendar (including iCloud, Google and other accounts added in Settings) and shows them on the wheel. Imported events are only shown on your device. They are never stored, synced or sent.
