@@ -75,6 +75,7 @@ Except as described below or as required by law, we do not provide your informat
 |---|---|---|
 | Google AdMob | Google LLC | Showing ads (only without TimeSpinner Plus) |
 | Firebase Authentication / Cloud Firestore | Google LLC | Account authentication, storing and syncing events and tags, counting users |
+| Google Sign-In | Google LLC | Logging in with a Google account |
 | Google Analytics (Firebase) | Google LLC | Checking usage, measuring ad performance |
 | Google Ads | Google LLC | Measuring and optimizing ads for the App |
 | App Store / StoreKit | Apple Inc. | Purchases of TimeSpinner Plus |

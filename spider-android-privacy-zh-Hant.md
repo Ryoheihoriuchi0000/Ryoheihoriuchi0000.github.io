@@ -61,6 +61,7 @@ TimeSpinner Plus 的購買由 Google Play 處理。本 App 透過 Google Play �
 | Google AdMob | Google LLC | 顯示廣告（僅在未使用 TimeSpinner Plus 時） |
 | Firebase Authentication / Cloud Firestore | Google LLC | 帳號驗證、行程和標籤的儲存與同步、統計使用者人數 |
 | Google 登入 | Google LLC | 使用 Google 帳號登入 |
+| 使用 Apple 登入 | Apple Inc. | 使用 Apple 帳號登入 |
 | Google Play 帳款服務 | Google LLC | 購買 TimeSpinner Plus |
 
 各公司的隱私權政策請參閱其官方頁面。

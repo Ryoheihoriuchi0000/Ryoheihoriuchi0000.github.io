@@ -75,6 +75,7 @@ TimeSpinner Plus 的購買由 Apple 處理。本 App 透過 Apple 確認購買�
 |---|---|---|
 | Google AdMob | Google LLC | 顯示廣告（僅在未使用 TimeSpinner Plus 時） |
 | Firebase Authentication / Cloud Firestore | Google LLC | 帳號驗證、行程和標籤的儲存與同步、統計使用者人數 |
+| Google 登入 | Google LLC | 使用 Google 帳號登入 |
 | Google Analytics（Firebase） | Google LLC | 確認使用情況、衡量廣告成效 |
 | Google Ads | Google LLC | 衡量本 App 廣告的成效並最佳化投放 |
 | App Store / StoreKit | Apple Inc. | 購買 TimeSpinner Plus |

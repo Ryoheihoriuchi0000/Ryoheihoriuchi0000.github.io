@@ -61,6 +61,7 @@ TimeSpinner Plus를 이용하지 않는 경우 Google AdMob 광고를 표시합�
 | Google AdMob | Google LLC | 광고 표시(TimeSpinner Plus를 이용하지 않는 경우에만) |
 | Firebase Authentication / Cloud Firestore | Google LLC | 계정 인증, 일정과 태그의 저장 및 동기화, 이용자 수 파악 |
 | Google 로그인 | Google LLC | Google 계정으로 로그인 |
+| Apple로 로그인 | Apple Inc. | Apple 계정으로 로그인 |
 | Google Play 결제 서비스 | Google LLC | TimeSpinner Plus 구매 |
 
 각 회사의 개인정보 처리방침은 각 회사의 공식 페이지에서 확인해 주세요.
