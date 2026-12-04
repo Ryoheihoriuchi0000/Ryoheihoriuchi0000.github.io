@@ -16,7 +16,7 @@ Events and tags you create in the App are stored on your device. If you do not l
 ### 1-2. Account and sync (optional)
 Only if you log in from Account in Settings, the App stores the following in Google Firebase (Authentication and Cloud Firestore, located in the Tokyo region) and syncs events and tags across devices logged in to the same account:
 
-- Your email address (when you create an account with an email address; when you log in with Google, the email address of your Google account)
+- Your email address (when you create an account with an email address; when you log in with Google, the email address of your Google account; when you log in with Apple, the email address Apple provides)
 - Your account ID
 - The contents of your events and tags
 
@@ -33,7 +33,7 @@ Even if you do not log in, the App creates an anonymous Firebase Authentication 
 Colors and display settings are stored only on your device and are not synced.
 
 ### 1-5. Purchases
-Purchases of TimeSpinner Plus are processed by Google Play. The App checks your purchase status through Google Play and does not receive your payment information.
+Purchases of TimeSpinner Plus are processed by Google Play. The App checks your purchase status through Google Play and does not receive your payment information. When you purchase in the app while logged in, the App records the ID of the purchased product and its expiration date in your account, so that you can use Plus on your other devices and in the web version with the same account.
 
 ### 1-6. Advertising
 If you do not have TimeSpinner Plus, the App shows ads through Google AdMob. Google may collect your device's advertising ID, IP address and the approximate location estimated from it, data on ads shown and tapped, and crash and performance diagnostics to show and measure ads. You can reset or delete the advertising ID in your device settings.

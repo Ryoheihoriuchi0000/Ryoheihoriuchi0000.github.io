@@ -16,7 +16,7 @@
 ### 1-2. 帳號與同步（可選）
 僅在您從設定的「帳號」登入時，本 App 才會將以下資訊儲存到 Google 的 Firebase（Authentication 與 Cloud Firestore，儲存位置為東京區域），並在登入同一帳號的裝置之間同步行程和標籤。
 
-- 電子郵件地址（以電子郵件地址註冊時；透過 Google 登入時為 Google 帳號的電子郵件地址）
+- 電子郵件地址（以電子郵件地址註冊時；透過 Google 登入時為 Google 帳號的電子郵件地址；透過 Apple 登入時為從 Apple 取得的電子郵件地址）
 - 帳號 ID
 - 行程和標籤的內容
 
@@ -33,7 +33,7 @@
 顏色和顯示設定僅儲存在裝置上，不會同步。
 
 ### 1-5. 購買
-TimeSpinner Plus 的購買由 Google Play 處理。本 App 透過 Google Play 確認購買狀態，不會取得付款資訊。
+TimeSpinner Plus 的購買由 Google Play 處理。本 App 透過 Google Play 確認購買狀態，不會取得付款資訊。在 App 內購買時，本 App 會在您登入的帳號中記錄所購商品的 ID 與到期時間，讓同一帳號的其他裝置與網頁版也能使用 Plus。
 
 ### 1-6. 廣告
 未使用 TimeSpinner Plus 時，本 App 會顯示 Google AdMob 廣告。為顯示和衡量廣告，Google 可能會收集裝置的廣告 ID、IP 位址及由此推測的大致位置、廣告顯示與點按資訊，以及當機和效能診斷資訊。您可以在裝置設定中重設或刪除廣告 ID。
