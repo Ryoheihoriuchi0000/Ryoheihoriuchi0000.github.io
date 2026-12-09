@@ -121,6 +121,11 @@ published under the AdMob publisher account `pub-8966340827917305`.
 - [Privacy Policy (日本語)](https://ryoheihoriuchi0000.github.io/adhack-privacy.html) — `adhack-privacy.html`
 - [Support (日本語)](https://ryoheihoriuchi0000.github.io/adhack-support.html) — `adhack-support.html`
 
+## チャンバラフォール
+
+- [Privacy Policy (日本語)](https://ryoheihoriuchi0000.github.io/chanbara-privacy.html) — `chanbara-privacy.md`
+- [Support (日本語)](https://ryoheihoriuchi0000.github.io/chanbara-support.html) — `chanbara-support.md`
+
 
 
 ## SELECT
