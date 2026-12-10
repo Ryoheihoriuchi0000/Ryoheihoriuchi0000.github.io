@@ -124,7 +124,13 @@ published under the AdMob publisher account `pub-8966340827917305`.
 ## チャンバラフォール
 
 - [Privacy Policy (日本語)](https://ryoheihoriuchi0000.github.io/chanbara-privacy.html) — `chanbara-privacy.md`
+- [Privacy Policy (English)](https://ryoheihoriuchi0000.github.io/chanbara-privacy-en.html) — `chanbara-privacy-en.md`
+- [Privacy Policy (한국어)](https://ryoheihoriuchi0000.github.io/chanbara-privacy-ko.html) — `chanbara-privacy-ko.md`
+- [Privacy Policy (简体中文)](https://ryoheihoriuchi0000.github.io/chanbara-privacy-zh.html) — `chanbara-privacy-zh.md`
 - [Support (日本語)](https://ryoheihoriuchi0000.github.io/chanbara-support.html) — `chanbara-support.md`
+- [Support (English)](https://ryoheihoriuchi0000.github.io/chanbara-support-en.html) — `chanbara-support-en.md`
+- [Support (한국어)](https://ryoheihoriuchi0000.github.io/chanbara-support-ko.html) — `chanbara-support-ko.md`
+- [Support (简体中文)](https://ryoheihoriuchi0000.github.io/chanbara-support-zh.html) — `chanbara-support-zh.md`
 
 
 
