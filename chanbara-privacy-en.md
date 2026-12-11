@@ -44,6 +44,13 @@ When you play matches, the following is saved with the identifier of the account
 
 We use this only to adjust how many coins and experience points each match result gives.
 
+For rankings and names, the following is saved in Google Firebase.
+
+- The name you chose, including the automatic name made of "Noname" and a number. We save it so that two people cannot use the same name. When you change your name, the old name becomes free for other people.
+- The names shown in rankings, and the name of the partner you played Co-op with. They are saved together with a number made from your Game Center identifier.
+
+Your rank and score are saved in Game Center.
+
 ## Random matches (Game Center)
 
 Random matches use Apple's Game Center.
