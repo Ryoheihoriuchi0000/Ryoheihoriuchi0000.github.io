@@ -21,7 +21,7 @@ There is no account sign-up.
 
 The following is saved on your device and is not sent to our servers.
 
-- Rank, record (wins, losses and winning streak), experience points, coins and the items you own
+- Record (wins, losses and winning streak) and the items you own
 - Settings (music, sound effects and vibration on or off)
 
 Deleting the App deletes this information.
@@ -37,6 +37,12 @@ If you use the friends feature, the following is saved in Google Firebase.
 - The room number while you wait for a friend
 
 We use this only for the friends feature. To have it deleted, send your friend code to the email address below.
+
+When you play matches, the following is saved with the identifier of the account with no name. Your name is not included.
+
+- Experience points, number of coins and number of matches played
+
+We use this only to adjust how many coins and experience points each match result gives.
 
 ## Random matches (Game Center)
 
@@ -73,3 +79,5 @@ If we change this policy, we will post it on this page.
 **Email:** russell2026@outlook.jp
 
 Effective date: December 9, 2026
+
+Last revised: December 11, 2026
