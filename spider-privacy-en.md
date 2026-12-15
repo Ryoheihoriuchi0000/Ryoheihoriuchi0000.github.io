@@ -4,7 +4,7 @@
 
 **TimeSpinner - Circle Calendar** (iOS, hereinafter "the App") protects users' personal information appropriately in accordance with this Privacy Policy.
 
-Last updated: December 5, 2026
+Last updated: December 15, 2026
 
 ---
 
@@ -38,6 +38,8 @@ Purchases of TimeSpinner Plus are processed by Apple. The App checks your purcha
 Purchases in the web version are processed by Stripe. To process a purchase, your account ID and registered email address are sent to Stripe, and your purchase status is recorded in that account. The App does not receive payment information such as card numbers.
 
 When you start a trial that requires no payment in the web version, the fact that you used the trial and its end date and time are recorded in that account (including an anonymous account).
+
+To identify people who got the app during a period when it was sold for a price, the App may send your purchase record signed by Apple (such as the date you first got the App and the version) to the developer’s server when you open the App. The server verifies the record and, if it applies, records TimeSpinner Plus with no expiration date in that account (including an anonymous account). The record you send is not stored.
 
 ### 1-6. Advertising
 If you do not have TimeSpinner Plus, the App shows ads through Google AdMob. Google may collect your device's advertising identifier (only if you allow tracking), IP address and the approximate location estimated from it, data on ads shown and tapped, and crash and performance diagnostics to show and measure ads. If you do not allow tracking, ads are shown without the advertising identifier.
