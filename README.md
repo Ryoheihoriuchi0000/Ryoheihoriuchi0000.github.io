@@ -35,6 +35,8 @@ published under the AdMob publisher account `pub-8966340827917305`.
 
 - [Privacy Policy (日本語)](https://ryoheihoriuchi0000.github.io/sol-privacy.html) — `sol-privacy.html`
 - [Privacy Policy (English)](https://ryoheihoriuchi0000.github.io/sol-privacy-en.html) — `sol-privacy-en.html`
+- [Support (日本語)](https://ryoheihoriuchi0000.github.io/sol-support.html) — `sol-support.html`
+- [Support (English)](https://ryoheihoriuchi0000.github.io/sol-support-en.html) — `sol-support-en.html`
 
 ## Pace
 
