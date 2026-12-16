@@ -24,6 +24,12 @@ A. Tap the palette button at the top left and choose Realistic, Watercolor, Engr
 **Q. How do I add a widget?**
 A. Touch and hold the Home Screen, tap Edit, then Add Widget, and choose Sol.
 
+**Q. Can I get a reminder on the day?**
+A. Tap the gear button at the top left, open Event Reminders, and turn on reminders for the morning of the day or the day before.
+
+**Q. What happens after a date passes?**
+A. The slice grows the other way and Sol shows the day number. Turn off Show Past Events in Settings to hide past events.
+
 ## Credits
 
 Planet and sun textures: [Solar System Scope](https://www.solarsystemscope.com/textures/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
