@@ -1,8 +1,8 @@
 # Support
 
-## Sol Support
+## Leck Support
 
-Thank you for using Sol. The app is available for iPhone.
+Thank you for using Leck. The app is available for iPhone.
 
 ## Contact
 
@@ -22,13 +22,13 @@ A. Tap the event in the list to open it. You can delete it from the same screen.
 A. Tap the palette button at the top left and choose Realistic, Watercolor, Engraving or Oil.
 
 **Q. How do I add a widget?**
-A. Touch and hold the Home Screen, tap Edit, then Add Widget, and choose Sol.
+A. Touch and hold the Home Screen, tap Edit, then Add Widget, and choose Leck.
 
 **Q. Can I get a reminder on the day?**
 A. Tap the gear button at the top left, open Event Reminders, and turn on reminders for the morning of the day or the day before.
 
 **Q. What happens after a date passes?**
-A. The slice grows the other way and Sol shows the day number. Turn off Show Past Events in Settings to hide past events.
+A. The slice grows the other way and Leck shows the day number. Turn off Show Past Events in Settings to hide past events.
 
 ## Credits
 

@@ -31,7 +31,7 @@ published under the AdMob publisher account `pub-8966340827917305`.
 - [Support (日本語)](https://ryoheihoriuchi0000.github.io/Polaris-support.html) — `Polaris-support.html`
 - [Support (English)](https://ryoheihoriuchi0000.github.io/Polaris-support-en.html) — `Polaris-support-en.html`
 
-## Sol
+## Leck
 
 - [Privacy Policy (日本語)](https://ryoheihoriuchi0000.github.io/sol-privacy.html) — `sol-privacy.html`
 - [Privacy Policy (English)](https://ryoheihoriuchi0000.github.io/sol-privacy-en.html) — `sol-privacy-en.html`

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Sol** (iOS, hereinafter "the App") protects users' personal information in accordance with this Privacy Policy.
+**Leck** (iOS, hereinafter "the App") protects users' personal information in accordance with this Privacy Policy.
 
 Last updated: December 17, 2026
 
