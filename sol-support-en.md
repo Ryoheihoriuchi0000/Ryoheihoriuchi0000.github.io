@@ -19,7 +19,7 @@ A. Tap the + button at the top right, enter a title, date and color, then save.
 A. Tap the event in the list to open it. You can delete it from the same screen.
 
 **Q. How do I change the design?**
-A. Tap the palette button at the top left and choose Realistic, Watercolor, Engraving or Oil.
+A. Tap the palette button at the top left and choose Realistic, Watercolor, Engraving, Oil, Cyanotype or Minimal.
 
 **Q. How do I add a widget?**
 A. Touch and hold the Home Screen, tap Edit, then Add Widget, and choose CleeK.
