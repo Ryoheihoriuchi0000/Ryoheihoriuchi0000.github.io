@@ -1,5 +1,6 @@
 ---
 lang: ja
+layout: ja
 ---
 
 # 出典とライセンス
