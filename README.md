@@ -140,6 +140,13 @@ published under the AdMob publisher account `pub-8966340827917305`.
 - [Support (简体中文)](https://ryoheihoriuchi0000.github.io/chanbara-support-zh.html) — `chanbara-support-zh.md`
 
 
+## ロゼ
+
+- [Privacy Policy (日本語)](https://ryoheihoriuchi0000.github.io/roze-privacy.html) — `roze-privacy.html`
+- [Terms (日本語)](https://ryoheihoriuchi0000.github.io/roze-terms.html) — `roze-terms.html`
+- [Credits (日本語)](https://ryoheihoriuchi0000.github.io/roze-credits.html) — `roze-credits.html`
+- [Support (日本語)](https://ryoheihoriuchi0000.github.io/roze-support.html) — `roze-support.html`
+
 
 ## SELECT
 
