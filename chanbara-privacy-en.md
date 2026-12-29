@@ -24,7 +24,7 @@ The following is saved on your device and is not sent to our servers.
 - Record (wins, losses and winning streak) and the items you own
 - Settings (music, sound effects and vibration on or off)
 
-Deleting the App deletes this information.
+Deleting the App deletes your settings. Your record, coins and items stay on your device and come back if you install the App again on the same device.
 
 ## Information saved on servers (Google Firebase)
 
@@ -71,7 +71,7 @@ The App shows ads, delivered by Google's advertising service (AdMob).
 
 ## Purchases
 
-Coin purchases use App Store payment. We do not receive credit card numbers or other payment details.
+Purchases of coins and the Monthly License Card use App Store payment. We do not receive credit card numbers or other payment details.
 
 ## Children
 
@@ -87,4 +87,4 @@ If we change this policy, we will post it on this page.
 
 Effective date: December 9, 2026
 
-Last revised: December 11, 2026
+Last revised: December 30, 2026
